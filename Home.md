@@ -15,7 +15,7 @@ Hardware:
 
 - 3D printed case: [FreeCAD file, STL files and metal part blueprint](https://github.com/fra589/WeThermic/tree/master/FreeCAD)
 - 1 x [Wemos D1 mini ESP8266 WiFi microcontroller card](https://www.az-delivery.de/en/products/d1-mini-v3)
-- 1 x 3D printed wind sensor:
+- 1 x Wind sensor:
   - 2 x [Ø2x2 neodymium magnet](https://www.supermagnete.fr/eng/disc-magnets-neodymium/disc-magnet-2mm-2mm_S-02-02-N)
   - 1 x [Hall effect sensor KY-003](https://www.az-delivery.de/en/products/hall-sensor-modul-digital)
 - 1 x [Bosch BMP180 temperature and pressure sensor](https://www.az-delivery.de/en/products/azdelivery-gy-68-bmp180-barometrischer-sensor-luftdruck-modul-fur-arduino-und-raspberry-pi)
