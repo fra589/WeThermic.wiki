@@ -20,6 +20,7 @@ Hardware:
   - 1 x [Hall effect sensor KY-003](https://www.az-delivery.de/en/products/hall-sensor-modul-digital)
 - 1 x [Bosch BMP180 temperature and pressure sensor](https://www.az-delivery.de/en/products/azdelivery-gy-68-bmp180-barometrischer-sensor-luftdruck-modul-fur-arduino-und-raspberry-pi)
 - 1 x [Thermistor 10KΩ MF52B B3435 1%](https://www.amazon.fr/dp/B09BV65GMZ?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- 1 x [Resistance 10KΩ 1/4W 1%](https://www.amazon.fr/r%C3%A9sistances-m%C3%A9tallique-Tol%C3%A9rance-R%C3%A9sistances-limitation/dp/B08QRJZ82J/ref=sr_1_3?dib=eyJ2IjoiMSJ9.R0k8Gm7fp6BS8Kf-RlW35tW0QGT_0WRKFMN1pSKnelOy1LhzqpBL81UYb2PBtVInEAT9uYvL4Xwfgn9G3ciz-jssR3zC9eXah_43FvA3Bc4Jffo3a9GKL57ZFmAMKA1ggu93iK6QF9k1gQVAGSwDk_VQqjDt05YM41sjVbyhy2X3GaWuC5LdeSj_Q4wHaTxRpjMxL_cwo8XNK9SWhcxjJvDk93tmlm2UfZsSzTYiEyLdZZOpA2E6dUqWd3tSb5ZppxQKieaFsw_0FiMFKdcXfitUAaoe2f4-VyPLhNG-tzc.seHS73eJGL8Oz4zOfkocyZR9DZjIlXRJjdlZrykTOPM&dib_tag=se&keywords=Resistance+10K%E2%84%A6+1%2F4W+1%25&qid=1717003450&sr=8-3) - [Or an assortment...](https://www.amazon.fr/dp/B07DJ5644W?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - 1 x [I2C SSD1306 OLED screen, 0.96 Inch, 128x64 Pixel](https://www.az-delivery.de/en/products/0-96zolldisplay?variant=26462805705)
 
 ---
