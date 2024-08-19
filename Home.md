@@ -13,7 +13,7 @@ This is intended to help detect thermal ascents in free flight flying model airc
 ---
 Hardware:
 
-- 3D printed case: [FreeCAD file, STL files and metal part blueprint](https://github.com/fra589/WeThermic/tree/master/FreeCAD)
+- 3D printed case: [FreeCAD file, STL files and metal part drawing](https://github.com/fra589/WeThermic/tree/master/FreeCAD)
 - 1 x [Wemos D1 mini ESP8266 WiFi microcontroller card](https://www.az-delivery.de/en/products/d1-mini-v3)
 - 1 x Wind sensor:
   - 2 x [Ø2x2 neodymium magnet](https://www.supermagnete.fr/eng/disc-magnets-neodymium/disc-magnet-2mm-2mm_S-02-02-N)
