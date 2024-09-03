@@ -1,6 +1,9 @@
 <p align="center">(Recommended procedure with Microsoft Windows)</p>
 
-Prerequisites: Before starting, you must have correctly installed the driver (available here: https://www.wemos.cc/en/latest/ch340_driver.html) and connected your Wemos D1 mini card.
+Prerequisites:  
+Before starting, you must have correctly installed the driver available here:  
+https://www.wemos.cc/en/latest/ch340_driver.html  
+and connected your Wemos D1 mini card.  
 
 The firmware (part of the software managing the hardware) and the application (part managing the web interface) of the WeThermic weather station are available (already compiled and ready to use) here: https://github.com/fra589/WeThermic/releases
 
@@ -28,10 +31,5 @@ The firmware (part of the software managing the hardware) and the application (p
   - At the end of the upload to the Wemos D1 card, the flashing program displays "FINISH" in blue:
 <p align="center"><img align="center" src="https://github.com/user-attachments/assets/38a80c22-de72-4e17-9e48-7fa1bef4b909" /></p>
 
-<p align="center" style="bold">
-Your Wemos D1 mini card is ready<br />to operate your WeThermic weather station.
-</p>
 
-
-
-
+**Your Wemos D1 mini card is now ready to operate your WeThermic weather station.**
