@@ -14,18 +14,23 @@ The firmware (part of the software managing the hardware) and the application (p
   - Click OK.
 <p align="center"><img align="center" src="https://github.com/user-attachments/assets/e74b6183-09a2-471a-9ed5-2db7c9eda94f" /></p>
 
-   - Cochez la première ligne, puis cliquez sur le bouton ![image](https://github.com/fra589/BeCG/assets/19529154/0a2070db-9ae5-4d9f-b6db-38b3b736e7d8) de la même ligne pour sélectionner le fichier firmware et entres l'adresse = 0x0 dans la case à droite de la ligne,
-   - cochez la deuxième ligne et sélectionnez le fichier application et entrez l'adresse 0x200000,
-   - en bas de la fenêtre, sélectionnez le port COM sur lequel la carte Wemos D1 mini est conneté ainsi que la vitesse de communication (BAUD) à 921600,
-   - enfin, cliquez sur le bouton START : 
-<p align="center"><img align="center" src="https://github.com/fra589/BeCG/assets/19529154/a66bd473-149f-487a-8ef5-641c438d74a9" /></p>
+  - Check the first line, 
+    - click on the ![image](https://github.com/user-attachments/assets/be0abb00-6d5c-48d6-8517-9b9ffe1bd8d2) button on the same line to select the firmware file,
+    - enter the address = 0x0 in the box to the right of the line,
+  - check the second line
+    - select the application file,
+    - enter the address 0x200000,
+  - at the bottom of the window, select the COM port on which the Wemos D1 mini card is connected as well as the communication speed (BAUD) at 460800,
+<p align="center"><img align="center" src="https://github.com/user-attachments/assets/3d4e803b-da03-4f06-a678-e8537fb44f7a" /></p>
 
-   - A la fin du téléchargement dans la carte Wemos D1 mini, le programme de flashage affiche "FINISH" en bleu : 
-<p align="center"><img align="center" src="https://github.com/fra589/BeCG/assets/19529154/16d94fb8-982c-4119-acbf-ea7dbca35241" /></p>
+  - finally, click on the START button:
 
-<h2 align="center" style="bold">
-Votre carte Wemos D1 mini est prête<br />à faire fonctionner votre balance BeCG.
-</h2>
+  - At the end of the upload to the Wemos D1 card, the flashing program displays "FINISH" in blue:
+<p align="center"><img align="center" src="https://github.com/user-attachments/assets/38a80c22-de72-4e17-9e48-7fa1bef4b909" /></p>
+
+<p align="center" style="bold">
+Your Wemos D1 mini card is ready<br />to operate your WeThermic weather station.
+</p>
 
 
 
