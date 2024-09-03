@@ -5,7 +5,7 @@ Before starting, you must have correctly installed the driver available here:
 https://www.wemos.cc/en/latest/ch340_driver.html  
 and connected your Wemos D1 mini card.  
 
-The firmware (part of the software managing the hardware) and the application (part managing the web interface) of the WeThermic weather station are available (already compiled and ready to use) here: https://github.com/fra589/WeThermic/releases
+The _**firmware**_ (part of the software managing the hardware) and the _**application**_ (part managing the web interface) of the WeThermic weather station are available (already compiled and ready to use) here: https://github.com/fra589/WeThermic/releases
 
 1) Download the latest available release of both elements:
   - WeThermic.firmware\_v<span>_X.Y.ZZZZZZZZ_</span>.bin 
@@ -15,7 +15,7 @@ The firmware (part of the software managing the hardware) and the application (p
 <p align="center"><img align="center" width="80%" src="https://github.com/user-attachments/assets/df4e3046-ee23-4163-bdef-d7daa41f1958" /></p>
 
   - Click OK.
-<p align="center"><img align="center" src="https://github.com/user-attachments/assets/e74b6183-09a2-471a-9ed5-2db7c9eda94f" /></p>
+<p align="center"><img align="center" src="https://github.com/user-attachments/assets/388338ab-625f-4da5-ae7a-f4c2789a7e40" /></p>
 
   - Check the first line, 
     - click on the ![image](https://github.com/user-attachments/assets/be0abb00-6d5c-48d6-8517-9b9ffe1bd8d2) button on the same line to select the firmware file,
