@@ -9,7 +9,7 @@ WeThermic is a weather station, indicating on it's own screen:
     - air temperature,
     - atmospheric pressure.
 
-As well, WeThermic is able to display the corresponding curves on a web browser, via a WiFi network, with an historic duration of 5 minutes. 
+As well, WeThermic is able to display the corresponding curves on a web browser, via a WiFi network, with an historic duration of 5, 10 or 20 minutes. 
 This is intended to help detect thermal ascents in free flight flying model aircraft.  
 
 ---
