@@ -1,6 +1,8 @@
 <h1>WeThermic's wiki home.</h1>
-<img align='left' width='10%' src='https://github.com/fra589/WeThermic/blob/master/FreeCAD/Capture%20d%E2%80%99%C3%A9cran_2024-05-17_12-25-46.png' />
-
+<img align='left' width='10%' src='https://github.com/fra589/WeThermic/blob/master/images/freecad01.png' />
+  
+  
+  
 WeThermic is a weather station, indicating on it's own screen:  
 
     - wind speed,
