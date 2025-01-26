@@ -1,4 +1,4 @@
-<h1>WeThermic's wiki home.</h1>
+**WeThermic's wiki home.**
 <img align='left' width='10%' src='https://github.com/fra589/WeThermic/blob/master/images/freecad01.png' />
   
   
